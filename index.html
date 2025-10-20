@@ -3,323 +3,546 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>durvi fitness</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>royal</title>
+    <!-- css-link -->
+     <link rel="stylesheet" href="css/style.css">
+    <!-- bootstrap-css -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- font-awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
-    
-<!-- headerr-sec -->
+<!-- header section -->
+
 <header class="header-sec">
-    <nav class="nav-sec">
-        <div class="container">
-            <div class="nav-main-div">
-                <div class="nav-child-div">
-                    <a href="">
-                        <img src="image/durvi fitness logo.svg" alt="">
-                    </a>
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <figure>
+          <img class="logo" src="image/logo.png" alt="">
+        </figure>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" >
+      <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">our services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">aircraft fleet</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">about us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">contact</a>
+          </li>
+        </ul>
+      <div class="d-flex nav-icon">
+        <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+        <a href="#"><i class="fa-regular fa-user"></i></a>
+      </div>
+    </div>
+  </div>
+  </nav>
+</header>
+
+<!-- offcanvas menu -->
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+        <div class="offcanvas-header">
+          <h5 id="offcanvasRightLabel">Offcanvas right</h5>
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav sm-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">our services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">aircraft fleet</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">about us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">contact</a>
+            </li>
+          </ul>
+           <div class="d-flex nav-icon">
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+          </div>
+        </div>
+      </div>
+
+<!-- banner section -->
+
+<section class="banner-sec">
+  <div class="container">
+    <div class="banner-main-div">
+      <h1>charter flight through out the world</h1>
+      <p>Lorem ipsum dolor sit amet consectetur. Tellus nulla suspendisse est odio orci convallis nibh vitae venenatis. Lorem nisl dui convallis praesent.</p>
+      <a href="">
+        book your flight
+        <img src="image/btn-img.png" alt="">
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- hello dreamer! -->
+
+<section class="dreamer-sec text-center">
+  <div class="container">
+    <div class="dreamer-span">
+      <span>hello dreamer</span>
+    </div>
+    <div class="dreamer-title ">
+      <h2>your perfect day with <div class="header-exter-color">royal aviation club</div></h2>
+    </div>
+    <div class="dreamer-main-img">
+      <figure class="main-img"><img src="image/dreamer.png" alt=""></figure>
+      <figure class="dreamer-video-icon "><img src="image/dreamer-video-icon.png" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<!-- dream come true! -->
+
+<section class="dream-come-sec">
+  <div class="container">
+    <div class="dream-come-top-div text-center">
+      <div class="dream-come-span">
+      <span>dream come true!</span>
+    </div>
+    <div class="dream-come-title">
+      <h2>"Discover the Art of Luxury Travel with <div class="header-exter-color"> Private Jets</div>”</h2>
+    </div>
+    <div class="dream-come-para">
+      <p>Private air travel designed around you, not the other way around.</p>
+    </div>
+    </div>
+    <div class="dream-come-card row">
+      <div class="dream-come-child-card col-xl-4 col-lg-6 col-12">
+        <div class="card">
+          <figure><img src="image/dream-come-1.png" alt=""></figure>
+          <figcaption class="text-center">
+            <h4>dassaultt falcon 7x</h4>
+            <p>capacity upto 15 people </p>
+            <div class="dream-btn">
+              <a href="">book now <img src="image/btn-img.png" alt=""></a>
+            </div>
+          </figcaption>
+        </div>
+      </div>
+      <div class="dream-come-child-card col-xl-4 col-lg-6 col-12">
+        <div class="card">
+          <figure><img src="image/dream-come-2.png" alt=""></figure>
+          <figcaption class="text-center">
+            <h4>dassaultt falcon 7x</h4>
+            <p>capacity upto 15 people </p>
+            <div class="dream-btn">
+              <a href="">book now <img src="image/btn-img.png" alt=""></a>
+            </div>
+          </figcaption>
+        </div>
+      </div>
+      <div class="dream-come-child-card col-xl-4 col-lg-6 col-12">
+        <div class="card">
+          <figure><img src="image/dream-come-3.png" alt=""></figure>
+          <figcaption class="text-center">
+            <h4>dassaultt falcon 7x</h4>
+            <p>capacity upto 15 people </p>
+            <div class="dream-btn">
+              <a href="">book now <img src="image/btn-img.png" alt=""></a>
+            </div>
+          </figcaption>
+        </div>
+      </div>
+    </div>
+
+     <div class="dream-come-card row">
+      <div class="dream-come-child-card col-xl-4 col-lg-6 col-12">
+        <div class="card">
+          <figure><img src="image/dream-come-4.png" alt=""></figure>
+          <figcaption class="text-center">
+            <h4>dassaultt falcon 7x</h4>
+            <p>capacity upto 15 people </p>
+            <div class="dream-btn">
+              <a href="">book now <img src="image/btn-img.png" alt=""></a>
+            </div>
+          </figcaption>
+        </div>
+      </div>
+      <div class="dream-come-child-card col-xl-4 col-lg-6 col-12">
+        <div class="card">
+          <figure><img src="image/dream-come-5.png" alt=""></figure>
+          <figcaption class="text-center">
+            <h4>dassaultt falcon 7x</h4>
+            <p>capacity upto 15 people </p>
+            <div class="dream-btn">
+              <a href="">book now <img src="image/btn-img.png" alt=""></a>
+            </div>
+          </figcaption>
+        </div>
+      </div>
+      <div class="dream-come-child-card col-xl-4 col-lg-6 col-12">
+        <div class="card">
+          <figure><img src="image/dream-come-6.png" alt=""></figure>
+          <figcaption class="text-center">
+            <h4>dassaultt falcon 7x</h4>
+            <p>capacity upto 15 people </p>
+            <div class="dream-btn">
+              <a href="">book now <img src="image/btn-img.png" alt=""></a>
+            </div>
+          </figcaption>
+        </div>
+      </div>
+    </div>
+    <div class="dream-come-bottom-btn col-12 text-center">
+      <a href="">explore more <img src="image/btn-img.png" alt=""></a>
+    </div>
+  </div>
+</section>
+
+<!-- services -->
+
+<section class="services-sec">
+  <div class="container">
+    <div class="services-top-div text-center">
+      <div class="services-span">
+        <span>services</span>
+      </div>
+      <div class="services-title">
+        <h2>our jet charter <div class="header-exter-color">services</div></h2>
+      </div>
+      <div class="services-para">
+        <p>Lorem ipsum dolor sit amet consectetur. In porta et tincidunt tellus volutpat in. Tortor sed maecenas </p>
+      </div>
+    </div>
+    <div class="services-main-dv">
+      <div class="services-child-div row">
+        <div class="services-inner-child-div col-12 col-lg-6">
+          <span>business</span>
+          <h3>business jet charter</h3>
+          <p>Check out strategies, ask questions and learn in the most effective way!</p>
+          <a href="">explore now <img src="image/btn-img.png" alt=""></a>
+        </div>
+         <div class="services-inner-child-div col-12 col-lg-6">
+          <figure><img src="image/services-1.png" alt=""></figure>
+         </div>
+      </div>
+      <div class="services-child-div row">
+        <div class="services-inner-child-div col-12 col-lg-6">
+          <span>ambulance</span>
+          <h3>air ambulance</h3>
+          <p>Discuss the market, develop your mindset through networking, and seize opportunities!</p>
+          <a href="">explore now <img src="image/btn-img.png" alt=""></a>
+        </div>
+         <div class="services-inner-child-div col-12 col-lg-6">
+          <figure><img src="image/services-2.png" alt=""></figure>
+         </div>
+      </div>
+      <div class="services-child-div row">
+        <div class="services-inner-child-div col-12 col-lg-6">
+          <span>delight</span>
+          <h3>delight vacation</h3>
+          <p>Connect with experienced mentors every week to track progress, clear doubts, and stay motivated</p>
+          <a href="">explore now <img src="image/btn-img.png" alt=""></a>
+        </div>
+         <div class="services-inner-child-div col-12 col-lg-6">
+          <figure><img src="image/services-3.png" alt=""></figure>
+         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- special offer -->
+
+<section class="special-offer-sec">
+  <div class="container">
+    <div class="special-offer-top-div text-center">
+      <div class="special-offer-span">
+        <span>special offer</span>
+      </div>
+      <div class="special-offer-title">
+        <h2>Experience Luxury in the Clouds <div class="header-exter-color">— Special Offer Inside</div></h2>
+      </div>
+    </div>
+    <div class="special-offer-main-div">
+      
+      <div class="special-offer-child-div special-offer-child-div-titlt">
+       <div class="div-1 underline">point of depeture</div>
+        <div class="div-1 underline">point of arrival</div>
+        <div class="div-1 underline">date of departure</div>
+        <div class="div-2 underline">aircraft</div>
+        <div class="div-2 underline">cost</div>
+        <div class="div-2 underline">leave a request</div>
+      </div>
+      <div class="special-offer-child-div">
+        <div class="div-1">mumbai</div>
+        <div class="div-1">paris</div>
+        <div class="div-1">10/08 - 11/08</div>
+        <div class="div-2">falcon 600</div>
+        <div class="div-2">12000 uSD</div>
+        <div class="div-2 special-offer-btn">book now <img src="image/btn-img.png" alt=""></div>
+      </div>
+      <div class="special-offer-child-div">
+        <div class="div-1">mumbai</div>
+        <div class="div-1">paris</div>
+        <div class="div-1">10/08 - 11/08</div>
+        <div class="div-2">falcon 600</div>
+        <div class="div-2">12000 uSD</div>
+        <div class="div-2 special-offer-btn">book now <img src="image/btn-img.png" alt=""></div>
+      </div>
+      <div class="special-offer-child-div">
+        <div class="div-1">mumbai</div>
+        <div class="div-1">paris</div>
+        <div class="div-1">10/08 - 11/08</div>
+        <div class="div-2">falcon 600</div>
+        <div class="div-2">12000 uSD</div>
+        <div class="div-2 special-offer-btn">book now <img src="image/btn-img.png" alt=""></div>
+      </div>
+      <div class="special-offer-child-div">
+        <div class="div-1">mumbai</div>
+        <div class="div-1">paris</div>
+        <div class="div-1">10/08 - 11/08</div>
+        <div class="div-2">falcon 600</div>
+        <div class="div-2">12000 uSD</div>
+        <div class="div-2 special-offer-btn">book now <img src="image/btn-img.png" alt=""></div>
+      </div>
+      <div class="special-offer-child-div">
+        <div class="div-1">mumbai</div>
+        <div class="div-1">paris</div>
+        <div class="div-1">10/08 - 11/08</div>
+        <div class="div-2">falcon 600</div>
+        <div class="div-2">12000 uSD</div>
+        <div class="div-2 special-offer-btn">book now <img src="image/btn-img.png" alt=""></div>
+      </div>
+    </div>
+    <div class="special-offer-bottom-div text-center">
+      <a href="">explore more</a>
+    </div>
+  </div>
+</section>
+
+<!-- our team -->
+
+<!-- <section class="our-team-sec">
+  <div class="container">
+    <div class="our-team-top-div text-center">
+      <div class="our-team-span">
+        <span>our team</span>
+      </div>
+      <div class="our-team-title">
+        <h2>Meet the Minds Behind <div class="header-exter-color">the Mission</div></h2>
+      </div>
+    </div>
+    <div class="row our-team-main-div">
+      <div class="col-lg-3 our-team-card">
+        <figure><img src="image/our-team-1.png" alt=""></figure>
+        <figcaption>
+          <h4>alicia cierra</h4>
+          <p>director of royal aviation</p>
+          <figure><img src="image/our-team-icon-img.png" alt=""></figure>
+        </figcaption>
+      </div>
+      <div class="col-lg-3 our-team-card">
+        <figure><img src="image/our-team-2.png" alt=""></figure>
+        <figcaption>
+          <h4>sargio marquina</h4>
+          <p>managing head</p>
+          <figure><img src="image/our-team-icon-img.png" alt=""></figure>
+        </figcaption>
+      </div>
+      <div class="col-lg-3 our-team-card">
+        <figure><img src="image/our-team-3.png" alt=""></figure>
+        <figcaption>
+          <h4>raquel murio</h4>
+          <p>head of customer</p>
+          <figure><img src="image/our-team-icon-img.png" alt=""></figure>
+        </figcaption>
+      </div>
+      <div class="col-lg-3 our-team-card">
+        <figure><img src="image/our-team-4.png" alt=""></figure>
+        <figcaption>
+          <h4>marcedice herara</h4>
+          <p>chief executive</p>
+          <figure><img src="image/our-team-icon-img.png" alt=""></figure>
+        </figcaption>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- Predestined -->
+
+<section class="Predestined-sec">
+  <div class="container">
+    <div class="Predestined-main-div row">
+      <div class="Predestined-span text-center">
+        <span>Predestined</span>
+      </div>
+      <div class="Predestined-border-div">
+         <div class="Predestined-child-div row">
+        <div class="Predestined-inner-child-div col-lg-6">
+          <figure class="Predestined-main-img"><img src="image/Predestined-1.png" alt=""></figure>
+        </div>
+        <div class="Predestined-inner-child-div col-lg-6">
+          <span>testimonials</span>
+          <h2>What Our Clients Say About <div class="header-exter-color">Flying With Us</div></h2>
+          <div class="Predestined-img-div">
+            <div class="Predestined-img-div-1">
+              <figure><img src="image/Predestined-2.png" alt=""></figure>
+            </div>
+            <div class="Predestined-img-div-2">
+              <h5>mariana dsouza</h5>
+            <p>Lorem ipsum dolor sit amet consectetur. Ultrices libero tincidunt et vitae molestie. Sed fusce turpis </p>
+            </div>
+          </div>
+          <div class="Predestined-img-div">
+            <div class="Predestined-img-div-1">
+              <figure><img src="image/Predestined-3.png" alt=""></figure>
+            </div>
+            <div class="Predestined-img-div-2">
+              <h5>juliana costraa</h5>
+            <p>Lorem ipsum dolor sit amet consectetur. Ultrices libero tincidunt et vitae molestie. Sed fusce turpis </p>
+          </div>
+            </div>
+        </div>
+      </div>
+      <div class="Predestined-child-div row">
+        <div class="Predestined-inner-child-div card-gap col-lg-6">
+         <div class="card-padding">
+            <p>Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.</p>
+            <div class="d-flex">
+              <img src="image/Predestined-4.png" alt="">
+              <div>
+                <h6 class="header-6">benjamin martinez</h6>
+                <p>wealth ai student</p>
+              </div>
+              </div>
+         </div>
+        </div>
+        <div class="Predestined-inner-child-div card-gap col-lg-6">
+          <div class="card-padding">
+              <p>Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.</p>
+              <div class="d-flex">
+                <img src="image/Predestined-4.png" alt="">
+                <div class="header-6">
+                  <h6>benjamin martinez</h6>
+                  <p>wealth ai student</p>
                 </div>
-                <div class="nav-child-div">
-                    <ul>
-                        <li><a href="index.html">Home </a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="Gallery.html">Gallery</a></li>
-                        <li><a href="Classes.html">Classes</a></li>
-                    </ul>
+              </div>
+          </div>
+        </div>
+      </div>
+      <div class="Predestined-child-div row">
+        <div class="Predestined-inner-child-div card-gap col-lg-6">
+          <div class="card-padding">
+              <p>Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.</p>
+              <div class="d-flex">
+                <img src="image/Predestined-6.png" alt="">
+                <div class="header-6">
+                  <h6>alicia sierraa</h6>
+                  <p>wealth ai student</p>
                 </div>
-                <div class="nav-child-div">
-                    <a class="nav-btn" href="Register.html">Register</a>
-                </div>
-            </div>
+              </div>
+          </div>
         </div>
-    </nav>
-        <div class="container">
-            <div class="banner-main-div">
-                <h1><span>Achieve Your</span> Fitness Goals Here</h1>
-                <p>A gym is more than just a place to workout, it's a community fueled by determination and perseverance. Gym is  not a play with your body , it’s a part of our daily life.</p>
-                <a class="cmn-btn" href="">Click here</a>
+        <div class="Predestined-inner-child-div card-gap col-lg-6">
+          <div class="card-padding">
+            <p>Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.Lorem ipsum dolor sit amet consectetur. Arcu elit leo ipsum varius adipiscing cursus et sodales nunc. Venenatis id tortor phasellus in euismod sapien dolor nulla. Nulla ullamcorper lacus ut in eu. Aenean nulla non fames laoreet nulla.</p>
+            <div class="d-flex">
+              <img src="image/Predestined--7.png" alt="">
+              <div class="header-6">
+                <h6>marcedis colmera</h6>
+                <p>wealth ai student</p>
+              </div>
             </div>
+          </div>
         </div>
-    </header>
-
-<!-- Our Story -->
-
-<section class="story-sec">
-    <div class="container">
-        <div class="story-main-div">
-            <div class="story-child-div">
-                <!-- <i class="fa-solid fa-play"></i> -->
-                <!-- <img class="play" src="image/play 1.svg" alt=""> -->
-                <img src="image/story.svg" alt="">
-            </div>
-            <div class="story-child-div">
-                <h2 class="cmn-head cmn-underline">Our Story</h2>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
-                <a class="cmn-btn" href="">Read more</a>
-            </div>
-        </div>
+      </div>
+      </div>
     </div>
+  </div>
 </section>
 
-<!-- Why Choose Us -->
-
-<section class="choose-sec">
-    <div class="container">
-        <div class="choose-top-div">
-            <h2 class="cmn-head cmn-underline cmn-underline-1">Why Choose Us</h2>
-        </div>
-        <div class="choose-main-div">
-            <div class="choose-child-div">
-                <div class="choose-inner-child">
-                    <div class="choose-inner choose">
-                        <img src="image/choose-icon-1.svg" alt="">
-                        <img class="choose-img1" src="image/choose-icon-2.svg" alt="">
-                    </div>
-                    <div class="choose-inner">
-                        <h3>Free Equipment</h3>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p>
-                        <h3>Fast Cardio</h3>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p>
-                    </div>
-                </div>
-            </div>
-            <div class="choose-child-div">
-                <div class="choose-inner-child">
-                    <div class="choose-inner choose">
-                        <img src="image/choose-icon-3.svg" alt="">
-                        <img class="choose-img1" src="image/choose-icon-4.svg" alt="">
-                    </div>
-                    <div class="choose-inner">
-                        <h3>Certified Trainer</h3>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p>
-                        <h3>Flexible Time</h3>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p>
-                    </div>
-                </div>
-            </div>
-            <div class="choose-child-div">
-                <img src="image/choose.svg" alt="">
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Our Classes -->
-
-<section class="Classes-sec">
-    <div class="container">
-        <div class="Classes-top-div">
-            <h2 class="cmn-head cmn-underline ">Our Classes</h2>
-        </div>
-        <div class="Classes-main-div">
-            <div class="Classes-child-div">
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
-            </div>
-            <div class="Classes-child-div">
-                <img src="image/Classes-1.svg" alt="">
-                <h3>Cardio</h3>
-            </div>
-            <div class="Classes-child-div">
-                <img src="image/Classes-2.svg" alt="">
-                <h3>Workout</h3>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- card-sec -->
-
-<section class="card-sec">
-    <div class="container">
-        <div class="card-main-div">
-            <div class="card-child-div">
-                <img src="image/card-1.svg" alt="">
-                <span>+1000</span>
-                <h2>Working days</h2>
-            </div>
-            <div class="card-child-div">
-                <img src="image/card-2.svg" alt="">
-                <span>+700</span>
-                <h2>Happy clients</h2>
-            </div>
-            <div class="card-child-div">
-                <img src="image/card-3.svg" alt="">
-                <span>+300</span>
-                <h2>Success story</h2>
-            </div>
-            <div class="card-child-div">
-                <img src="image/card-4.svg" alt="">
-                <span>+250</span>
-                <h2>Perfect body</h2>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Meat Our Trainers -->
-
-<section class="Trainers-sec">
-    <div class="container">
-        <div class="Trainers-main-div">
-            <div class="Trainers-child-div">
-                <h2 class="cmn-head cmn-underline">Meat Our Trainers</h2>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum. </p>
-                <a class="cmn-btn" href="">More trainers</a>
-            </div>
-            <div class="Trainers-child-div">
-                <img src="image/Trainers.svg" alt="">
-            </div>
-        </div>
-    </div>
-</section>
-
-
-<!-- Choose Your Plan -->
-
-<section class="plan-sec">
-    <div class="container">
-        <div class="plan-top-div">
-            <h2 class="cmn-head cmn-underline cmn-underline-1">Choose Your Plan</h2>
-        </div>
-        <div class="plan-main-div">
-            <div class="plan-child-div">
-                <h2>GROUP TRAINING</h2>
-                <span class="span-1">$25</span>
-                <span class="span-2">Per month</span>
-                <p>Training  season include
-                   <span> Public Gym</span>
-                    Get 1 trainer in group</p>
-                    <a class="cmn-btn" href="">Choose plan</a>
-            </div>
-            <div class="plan-child-div">
-                <h2>PRIVATE TRAINING</h2>
-                <span class="span-1">$45</span>
-                <span class="span-2">Per month</span>
-                <p >Training  season include
-                    <span> Public Gym</span>
-                     Get 1 trainer for you</p>
-                     <a class="cmn-btn"  href="">Choose plan</a>
-            </div>
-           
-            <div class="plan-child-div plan-child">
-                <h2>ATHLETE TRAINING</h2>
-                <span class="span-1">$65</span>
-                <span class="span-2">Per month</span>
-                <p>Training  season include
-                    <span> Public Gym</span>
-                     Get 1 trainer for you</p>
-                     <a class=" plan-btn"  href="">Choose plan</a>
-            </div>         
-            <div class="plan-child-div">
-                <h2>CARDIO TRAINING</h2>
-                <span class="span-1">$30</span>
-                <span class="span-2">Per month</span>
-                 <p>Training  season include
-                    <span> Public Gym</span>
-                     Get 1 trainer for you</p>
-                     <a class="cmn-btn" style="" href="">Choose plan</a>
-            </div>         
-        </div>
-    </div>
-</section>
-
-
-<!-- What Clients Say -->
-
-
-<section class="Clients-sec">
-    <div class="container">
-        <div class="Clients-main-div">
-            <div class="Clients-child-div">
-                <!-- <divc class="div-1"></div> -->
-                    <span class="Clients"></span>
-                <img src="image/Clients.svg" alt="">
-            </div>
-            <div style="padding-left: 50px;" class="Clients-child-div">
-                <h2 class="cmn-head cmn-underline">What Clients Say</h2>
-             <div>   <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i></div>
-                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting.</p>
-                <h3 >Shanel William</h3>
-                <span>Orlando , UK</span>
-                <span>
-                    <a href=""><i class="fa-brands fa-instagram icon"></i></a>
-                    <a href=""> <i class="fa-brands fa-facebook-f icon"></i></a>
-                     <a href=""><i class="fa-brands fa-twitter icon"></i></a>
-                </span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- footer-sec -->
+<!-- footer section -->
 
 <footer class="footer-sec">
-    <div class="container">
-        <div class="footer-top-div">
-            <a href="">
-                <img src="image/durvi fitness logo.svg" alt="">
-            </a>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 footer-child-div">
+        <a href="">
+          <figure><img src="image/logo.png" alt=""></figure>
+          </a>
+          <p>royal aviation, a trusted choice for those valuing time, service, and reliability Explore unique features to customize your private flying experience your way</p>
+          <a class="number" href=""><i class="fa-solid fa-phone"></i>IN +91-11-40689002</a>
+      </div>
+      <div class="col-lg-2 footer-child-div">
+        <ul>
+          <li><a href="">Our product</a></li>
+          <li><a href="">Our Service</a></li>
+          <li><a href="">Membership</a></li>
+          <li><a href="">Our fleet</a></li>
+          <li><a href="">Airports</a></li>
+          <li><a href="">About us </a></li>
+          <li><a href="">E-book</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 footer-child-div">
+        <ul>
+          <li><a href="">Blogs</a></li>
+          <li><a href="">Career</a></li>
+          <li><a href="">Contact Us</a></li>
+          <li><a href="">Privacy policy</a></li>
+          <li><a href="">Terms & condition</a></li>
+          <li><a href="">News & media</a></li>
+          <li><a href="">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 footer-child-div">
+        <span>Get the latest Update</span>
+        <form action="">
+          <input type="email" placeholder="Enter your email">
+          <a href="">Subscribe</a>
+        </form>
+        <div class="footer-icon-div text-end">
+          <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+          <a href=""><i class="fa-brands fa-instagram"></i></a>
+          <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+          <a href=""><img class="youtub" src="image/YouTube Studio.png" alt=""></a>
         </div>
-        <div class="footer-main-div">
-            <div class="footer-child-div">
-                <ul>
-                    <li><i class="fa-solid fa-location-arrow"></i><a href=""> <p style="display: inline-block; max-width: 355px; padding-left: 39px;">RajLaxmi Bhawan, Ukhra Bazaar, near DTDC  Courier service, Ukhra, West Bengal 713363</p> </a></li>
-                    <li><a href=""> <i class="fa-solid fa-phone"></i>+91 90468 78877</a></li>
-                    <li><a href=""> <i class="fa-solid fa-envelope"></i>nilughosh27@gmail.com</a></li>
-                </ul>
-            <a href=""><i class="fa-brands fa-instagram sabbir"></i></a>
-            <a href=""><i class="fa-brands fa-facebook-f sabbir"></i></a>
-            <a href=""><i class="fa-brands fa-twitter sabbir"></i></a>
-            <a href=""><i class="fa-brands fa-youtube sabbir"></i></a>
-            </div>
-            <div class="footer-child-div">
-                <span>Usefull Links</span>
-                <ul> 
-                    <li class="Lorem"><a href="">Lorem</a></li>
-                    <li class="Lorem"><a href="">Lorem</a></li>
-                    <li class="Lorem"><a href="">Lorem</a></li>
-                    <li class="Lorem"><a href="">Lorem</a></li>
-                    <li class="Lorem"><a href="">Lorem</a></li>
-                    <li class="Lorem"><a href="">Lorem</a></li>
-                </ul>
-            </div>
-            <div class="footer-child-div">
-                <span>Openings Time</span>
-                <ul>
-                    <li>Monday- <span class="time">6 am-12 am</span> and <span class="time">4 pm-10 pm</span></li>
-                    <li>Tuesday- <span class="time">6 am-12 am</span> and <span class="time">4 pm-10 pm</span></li>
-                    <li>Wednesday-<span class="time">6 am-12 am</span> and <span class="time">4 pm-10 pm</span></li>
-                    <li>Thusday- <span class="time">6 am-12 am</span> and <span class="time">4 pm-10 pm</span></li>
-                    <li>Friday- <span class="time">6 am-12 am</span> and <span class="time">4 pm-10 pm</span></li>
-                    <li>Saturday- Holiday</a></li>
-                    <li>Sunday- <span class="time">6 am-12 am</span> and <span class="time">4 pm-10 pm</span></li>
-                </ul>
-            </div>
+        <div class="delhi">
+          Delhi <img src="image/Vector 1.png" alt="">
+          Mumbai <img src="image/Vector 1.png" alt="">
+          Bengaluru <img src="image/Vector 1.png" alt="">
+          Dubai
         </div>
-        <div class="footer-bottom-div">
-            <span>Durvifitnesswebsite 2024 © all right reserved.</span>
-        </div>
+      </div>
     </div>
+  </div>
 </footer>
 
-<footer class="footer-2">
-    <div class="container">
-        <div class="footer-2-main-div">
-            <span>Design By C_K_T</span>
-        </div>
-    </div>
-</footer>
+<!-- footer bottom -->
 
 
 
-<!-- <a href="">
-    <i class="fa-brands fa-instagram icon"></i>
-</a> -->
-    
+<!-- bootstrap-js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<!-- font-awesome -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js" integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </body>
 </html>
